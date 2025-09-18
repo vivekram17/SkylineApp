@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sky_background"
+    tools:context=".MainActivity">
+
+    <!-- Flight Information Card -->
+    <net.skyscanner.backpack.card.BpkCardView
+        android:id="@+id/flightCard"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintWidth_percent="0.9"
+        app:cardCornerRadius="16dp"
+        android:layout_marginTop="24dp"
+        app:cardBackgroundColor="@color/sky_card_bg"
+        android:layout_marginBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <net.skyscanner.backpack.text.BpkText
+                android:id="@+id/flightCardTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Flight Information"
+                style="@style/bpkTextHeading3"
+                android:textColor="@color/sky_text_primary"
+                android:layout_marginBottom="12dp"/>
+
+            <net.skyscanner.backpack.text.BpkText
+                android:id="@+id/flightNumberText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="SK 987"
+                android:textColor="@color/sky_blue"
+                style="@style/bpkTextHeading1"/>
+        </LinearLayout>
+    </net.skyscanner.backpack.card.BpkCardView>
+
+    <!-- Departure Card -->
+    <net.skyscanner.backpack.card.BpkCardView
+        android:id="@+id/departureCard"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/flightCard"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintWidth_percent="0.9"
+        app:cardCornerRadius="12dp"
+        android:layout_marginTop="16dp"
+        app:cardBackgroundColor="@color/sky_teal_tint"
+        android:layout_marginBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <net.skyscanner.backpack.text.BpkText
+                android:id="@+id/departureTitleText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Departure"
+                style="@style/bpkTextHeading3"
+                android:textColor="@color/sky_teal"
+                android:layout_marginBottom="8dp"/>
+
+            <net.skyscanner.backpack.text.BpkText
+                android:id="@+id/departureAirportText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="LHR"
+                style="@style/bpkTextHeading1"
+                android:textColor="@color/sky_text_primary"
+                android:layout_marginTop="4dp"/>
+
+            <net.skyscanner.backpack.text.BpkText
+                android:id="@+id/departureTimeText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="10:30"
+                style="@style/bpkTextBodyDefault"
+                android:textColor="@color/sky_text_secondary"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
+    </net.skyscanner.backpack.card.BpkCardView>
+
+    <!-- Arrival Card -->
+    <net.skyscanner.backpack.card.BpkCardView
+        android:id="@+id/arrivalCard"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/departureCard"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintWidth_percent="0.9"
+        app:cardCornerRadius="12dp"
+        android:layout_marginTop="16dp"
+        app:cardBackgroundColor="@color/sky_blue_tint"
+        android:layout_marginBottom="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <net.skyscanner.backpack.text.BpkText
+                android:id="@+id/arrivalTitleText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Arrival"
+                style="@style/bpkTextHeading3"
+                android:textColor="@color/sky_blue"
+                android:layout_marginBottom="8dp"/>
+
+            <net.skyscanner.backpack.text.BpkText
+                android:id="@+id/arrivalAirportText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="JFK"
+                style="@style/bpkTextHeading1"
+                android:textColor="@color/sky_text_primary"
+                android:layout_marginTop="4dp"/>
+
+            <net.skyscanner.backpack.text.BpkText
+                android:id="@+id/arrivalTimeText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="14:50"
+                style="@style/bpkTextBodyDefault"
+                android:textColor="@color/sky_text_secondary"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
+    </net.skyscanner.backpack.card.BpkCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
